@@ -7777,5 +7777,1314 @@
    "recuadro": null,
    "accion": "Presiona \"Siguiente\" para continuar."
   }
+ ],
+ "tareas": [
+  {
+   "id": "modulos",
+   "titulo": "Conocer QPeople y Qtime",
+   "destino": [
+    1,
+    1
+   ],
+   "cubre": [
+    [
+     1,
+     1,
+     2
+    ]
+   ],
+   "claves": [
+    "módulos",
+    "qué es quickpass",
+    "legajos",
+    "firmas digitales",
+    "recibos de sueldo",
+    "contratos",
+    "solicitudes",
+    "portal del empleado"
+   ]
+  },
+  {
+   "id": "dashboard",
+   "titulo": "Conocer el Dashboard de inicio",
+   "destino": [
+    1,
+    3
+   ],
+   "cubre": [
+    [
+     1,
+     3,
+     5
+    ]
+   ],
+   "claves": [
+    "pantalla de inicio",
+    "inicio",
+    "indicadores",
+    "gráficos",
+    "presentismo",
+    "ausencias",
+    "llegadas tarde",
+    "portal del empleado",
+    "beneficios",
+    "cartelera"
+   ]
+  },
+  {
+   "id": "indic-agregar",
+   "titulo": "Agregar u ocultar un indicador",
+   "destino": [
+    2,
+    1
+   ],
+   "cubre": [
+    [
+     2,
+     1,
+     4
+    ]
+   ],
+   "claves": [
+    "indicador",
+    "gráfico",
+    "charts",
+    "selector de charts",
+    "presentismo",
+    "mostrar",
+    "quitar",
+    "casillero",
+    "flecha"
+   ]
+  },
+  {
+   "id": "indic-mover",
+   "titulo": "Mover y agrandar un indicador",
+   "destino": [
+    2,
+    5
+   ],
+   "cubre": [
+    [
+     2,
+     5,
+     5
+    ]
+   ],
+   "claves": [
+    "achicar",
+    "tamaño",
+    "arrastrar",
+    "cambiar de lugar",
+    "acomodar",
+    "indicador"
+   ]
+  },
+  {
+   "id": "indic-guardar",
+   "titulo": "Guardar la configuración del dashboard",
+   "destino": [
+    2,
+    6
+   ],
+   "cubre": [
+    [
+     2,
+     6,
+     7
+    ]
+   ],
+   "claves": [
+    "disquete",
+    "guardar",
+    "próximo inicio de sesión",
+    "indicadores"
+   ]
+  },
+  {
+   "id": "sector-crear",
+   "titulo": "Crear un sector",
+   "destino": [
+    3,
+    1
+   ],
+   "cubre": [
+    [
+     3,
+     1,
+     10
+    ]
+   ],
+   "claves": [
+    "alta",
+    "nuevo",
+    "agregar",
+    "cargar",
+    "área",
+    "administración",
+    "nuevo sector",
+    "nombre",
+    "guardar sector"
+   ]
+  },
+  {
+   "id": "sector-bajas",
+   "titulo": "Crear un sector de bajas",
+   "destino": [
+    3,
+    11
+   ],
+   "cubre": [
+    [
+     3,
+     11,
+     18
+    ]
+   ],
+   "claves": [
+    "bajas",
+    "desvinculados",
+    "dar de baja",
+    "baja de personal",
+    "sector de bajas o desvinculados",
+    "alta",
+    "nuevo",
+    "agregar",
+    "sector"
+   ]
+  },
+  {
+   "id": "usuario-crear",
+   "titulo": "Crear un usuario",
+   "destino": [
+    4,
+    1
+   ],
+   "cubre": [
+    [
+     4,
+     1,
+     16
+    ]
+   ],
+   "claves": [
+    "alta",
+    "nuevo",
+    "agregar",
+    "cargar",
+    "empleado",
+    "colaborador",
+    "persona",
+    "legajo",
+    "perfil",
+    "manual",
+    "nombre y apellido",
+    "campos obligatorios",
+    "link",
+    "ia"
+   ]
+  },
+  {
+   "id": "col-ocultar",
+   "titulo": "Ocultar o mostrar columnas",
+   "destino": [
+    5,
+    1
+   ],
+   "cubre": [
+    [
+     5,
+     1,
+     7
+    ],
+    [
+     10,
+     34,
+     34
+    ]
+   ],
+   "claves": [
+    "seleccionar columnas",
+    "quitar",
+    "agregar",
+    "tildar",
+    "vista",
+    "tabla"
+   ]
+  },
+  {
+   "id": "col-mover",
+   "titulo": "Mover una columna",
+   "destino": [
+    5,
+    8
+   ],
+   "cubre": [
+    [
+     5,
+     8,
+     10
+    ]
+   ],
+   "claves": [
+    "cambiar de lugar",
+    "orden",
+    "arrastrar",
+    "acomodar",
+    "tabla"
+   ]
+  },
+  {
+   "id": "col-guardar",
+   "titulo": "Guardar las columnas",
+   "destino": [
+    5,
+    11
+   ],
+   "cubre": [
+    [
+     5,
+     11,
+     12
+    ]
+   ],
+   "claves": [
+    "guardar columnas",
+    "vista por defecto",
+    "configuración",
+    "tabla"
+   ]
+  },
+  {
+   "id": "filtrar",
+   "titulo": "Filtrar un listado",
+   "destino": [
+    6,
+    1
+   ],
+   "cubre": [
+    [
+     6,
+     1,
+     8
+    ],
+    [
+     6,
+     15,
+     15
+    ]
+   ],
+   "claves": [
+    "filtro",
+    "filtros",
+    "añadir filtro",
+    "panel",
+    "nombre",
+    "apellido",
+    "sector",
+    "legajo",
+    "buscar persona"
+   ]
+  },
+  {
+   "id": "filtro-limpiar",
+   "titulo": "Limpiar un filtro",
+   "destino": [
+    6,
+    9
+   ],
+   "cubre": [
+    [
+     6,
+     9,
+     14
+    ]
+   ],
+   "claves": [
+    "quitar filtro",
+    "borrar filtro",
+    "eliminar filtro",
+    "ver todos",
+    "volver al listado"
+   ]
+  },
+  {
+   "id": "buscar-tabla",
+   "titulo": "Buscar en una tabla",
+   "destino": [
+    6,
+    16
+   ],
+   "cubre": [
+    [
+     6,
+     16,
+     19
+    ]
+   ],
+   "claves": [
+    "buscador",
+    "lupa",
+    "enter",
+    "campo buscar",
+    "encontrar",
+    "búsqueda"
+   ]
+  },
+  {
+   "id": "buscar-global",
+   "titulo": "Buscar en todo el sistema",
+   "destino": [
+    6,
+    20
+   ],
+   "cubre": [
+    [
+     6,
+     20,
+     26
+    ]
+   ],
+   "claves": [
+    "buscador global",
+    "búsqueda global",
+    "turnos",
+    "usuarios",
+    "dispositivos",
+    "encontrar",
+    "resultados",
+    "lápiz",
+    "editar registro"
+   ]
+  },
+  {
+   "id": "turno-crear",
+   "titulo": "Crear turno",
+   "destino": [
+    7,
+    1
+   ],
+   "cubre": [
+    [
+     7,
+     1,
+     16
+    ],
+    [
+     7,
+     53,
+     54
+    ],
+    [
+     7,
+     56,
+     56
+    ]
+   ],
+   "claves": [
+    "alta",
+    "nuevo",
+    "agregar",
+    "cargar",
+    "nuevo turno",
+    "horario",
+    "horario de trabajo",
+    "nombre",
+    "sector",
+    "usuarios",
+    "actualizar",
+    "guardar turno",
+    "tiempo y asistencia",
+    "menú"
+   ]
+  },
+  {
+   "id": "turno-tolerancias",
+   "titulo": "Configurar tolerancias de entrada y salida",
+   "destino": [
+    7,
+    17
+   ],
+   "cubre": [
+    [
+     7,
+     17,
+     22
+    ]
+   ],
+   "claves": [
+    "tolerancia",
+    "margen",
+    "minutos",
+    "llegada tarde",
+    "ausencia",
+    "salida anticipada",
+    "tol. entrada",
+    "tol. salida",
+    "turno"
+   ]
+  },
+  {
+   "id": "turno-semanas",
+   "titulo": "Agregar semanas",
+   "destino": [
+    7,
+    23
+   ],
+   "cubre": [
+    [
+     7,
+     23,
+     33
+    ],
+    [
+     7,
+     47,
+     49
+    ],
+    [
+     7,
+     55,
+     55
+    ]
+   ],
+   "claves": [
+    "semana",
+    "semanas",
+    "fecha de inicio",
+    "fecha de arranque",
+    "vigencia",
+    "lunes",
+    "horarios predeterminados",
+    "+nuevo",
+    "repetir",
+    "se repite",
+    "ciclo",
+    "se pisan",
+    "conflicto",
+    "guardar semana",
+    "turno"
+   ]
+  },
+  {
+   "id": "turno-franco",
+   "titulo": "Marcar un día como franco",
+   "destino": [
+    7,
+    34
+   ],
+   "cubre": [
+    [
+     7,
+     34,
+     39
+    ]
+   ],
+   "claves": [
+    "franco",
+    "francos",
+    "00:00",
+    "día libre",
+    "no trabaja",
+    "sábado",
+    "domingo",
+    "turno"
+   ]
+  },
+  {
+   "id": "turno-intervalo",
+   "titulo": "Configurar un intervalo de descanso",
+   "destino": [
+    7,
+    40
+   ],
+   "cubre": [
+    [
+     7,
+     40,
+     46
+    ]
+   ],
+   "claves": [
+    "intervalo",
+    "intervalos",
+    "almuerzo",
+    "descanso",
+    "horario dividido",
+    "reingreso",
+    "ausencia programada",
+    "turno"
+   ]
+  },
+  {
+   "id": "turno-semana-editar",
+   "titulo": "Editar una semana del turno",
+   "destino": [
+    7,
+    50
+   ],
+   "cubre": [
+    [
+     7,
+     50,
+     50
+    ]
+   ],
+   "claves": [
+    "modificar",
+    "cambiar",
+    "semana"
+   ]
+  },
+  {
+   "id": "turno-semana-eliminar",
+   "titulo": "Eliminar una semana del turno",
+   "destino": [
+    7,
+    51
+   ],
+   "cubre": [
+    [
+     7,
+     51,
+     51
+    ]
+   ],
+   "claves": [
+    "borrar",
+    "quitar",
+    "semana"
+   ]
+  },
+  {
+   "id": "turno-semana-duplicar",
+   "titulo": "Duplicar una semana del turno",
+   "destino": [
+    7,
+    52
+   ],
+   "cubre": [
+    [
+     7,
+     52,
+     52
+    ]
+   ],
+   "claves": [
+    "clonar",
+    "copiar",
+    "semana"
+   ]
+  },
+  {
+   "id": "plan-ver",
+   "titulo": "Ver el planificador",
+   "destino": [
+    8,
+    1
+   ],
+   "cubre": [
+    [
+     8,
+     1,
+     2
+    ]
+   ],
+   "claves": [
+    "planificador de turnos",
+    "calendario",
+    "grilla",
+    "horario de cada colaborador",
+    "día por día",
+    "turno",
+    "turnos"
+   ]
+  },
+  {
+   "id": "plan-filtrar",
+   "titulo": "Filtrar por fechas y usuario",
+   "destino": [
+    8,
+    3
+   ],
+   "cubre": [
+    [
+     8,
+     3,
+     18
+    ]
+   ],
+   "claves": [
+    "filtro",
+    "añadir filtro",
+    "rango de fechas",
+    "rango personalizado",
+    "calendario",
+    "período",
+    "semana",
+    "persona",
+    "colaborador",
+    "embudo",
+    "planificador",
+    "turno"
+   ]
+  },
+  {
+   "id": "plan-turno-crear",
+   "titulo": "Crear turno desde el planificador",
+   "destino": [
+    8,
+    19
+   ],
+   "cubre": [
+    [
+     8,
+     19,
+     26
+    ]
+   ],
+   "claves": [
+    "alta",
+    "nuevo",
+    "agregar",
+    "cargar",
+    "clic derecho",
+    "procesar turnos",
+    "actualizar",
+    "confirmar",
+    "horario nuevo",
+    "celda del colaborador",
+    "planificador"
+   ]
+  },
+  {
+   "id": "plan-turno-editar",
+   "titulo": "Editar turno desde el planificador",
+   "destino": [
+    8,
+    27
+   ],
+   "cubre": [
+    [
+     8,
+     27,
+     31
+    ]
+   ],
+   "claves": [
+    "modificar",
+    "cambiar",
+    "ver turno",
+    "visualizar",
+    "clic derecho",
+    "auditoría",
+    "planificador"
+   ]
+  },
+  {
+   "id": "plan-turno-eliminar",
+   "titulo": "Eliminar turno desde el planificador",
+   "destino": [
+    8,
+    32
+   ],
+   "cubre": [
+    [
+     8,
+     32,
+     35
+    ]
+   ],
+   "claves": [
+    "borrar",
+    "quitar",
+    "clic derecho",
+    "confirmar",
+    "planificador"
+   ]
+  },
+  {
+   "id": "ht-ver",
+   "titulo": "Ver el reporte de Horas trabajadas",
+   "destino": [
+    9,
+    1
+   ],
+   "cubre": [
+    [
+     9,
+     1,
+     6
+    ]
+   ],
+   "claves": [
+    "reportes",
+    "qtime reportes",
+    "fichadas",
+    "marcaciones",
+    "movimientos",
+    "horas",
+    "menú",
+    "con o sin turno",
+    "turno"
+   ]
+  },
+  {
+   "id": "ht-filtrar",
+   "titulo": "Filtrar por fechas y usuario",
+   "destino": [
+    9,
+    7
+   ],
+   "cubre": [
+    [
+     9,
+     7,
+     24
+    ]
+   ],
+   "claves": [
+    "filtro",
+    "añadir filtro",
+    "rango de fechas",
+    "rango personalizado",
+    "calendario",
+    "período",
+    "persona",
+    "sector",
+    "horas trabajadas"
+   ]
+  },
+  {
+   "id": "ht-colores",
+   "titulo": "Leer los colores del reporte",
+   "destino": [
+    9,
+    25
+   ],
+   "cubre": [
+    [
+     9,
+     25,
+     28
+    ]
+   ],
+   "claves": [
+    "naranja",
+    "referencias de color",
+    "colores",
+    "sin fichadas",
+    "ausencia",
+    "fichadas de ejemplo",
+    "horas trabajadas"
+   ]
+  },
+  {
+   "id": "ht-columnas",
+   "titulo": "Leer las columnas de Horas trabajadas",
+   "destino": [
+    9,
+    29
+   ],
+   "cubre": [
+    [
+     9,
+     29,
+     31
+    ]
+   ],
+   "claves": [
+    "columnas",
+    "fecha",
+    "dni",
+    "legajo",
+    "turno",
+    "intervalo",
+    "movimientos",
+    "horas netas",
+    "partes",
+    "observaciones",
+    "distancia",
+    "horas justificadas",
+    "diferencia",
+    "barra gris"
+   ]
+  },
+  {
+   "id": "ht-netas",
+   "titulo": "Ver las horas netas con un intervalo",
+   "destino": [
+    9,
+    32
+   ],
+   "cubre": [
+    [
+     9,
+     32,
+     35
+    ]
+   ],
+   "claves": [
+    "horas netas",
+    "descanso",
+    "almuerzo",
+    "fichadas de intervalo",
+    "descuento",
+    "horas trabajadas"
+   ]
+  },
+  {
+   "id": "ga-ver",
+   "titulo": "Ver la asistencia día por día",
+   "destino": [
+    10,
+    1
+   ],
+   "cubre": [
+    [
+     10,
+     1,
+     2
+    ]
+   ],
+   "claves": [
+    "gestión de asistencia",
+    "reporte",
+    "horarios cumplidos",
+    "horas trabajadas",
+    "horas extras",
+    "aprobar"
+   ]
+  },
+  {
+   "id": "ga-filtrar",
+   "titulo": "Filtrar por fechas y usuario",
+   "destino": [
+    10,
+    3
+   ],
+   "cubre": [
+    [
+     10,
+     3,
+     21
+    ]
+   ],
+   "claves": [
+    "filtro",
+    "añadir filtro",
+    "rango de fechas",
+    "rango personalizado",
+    "calendario",
+    "período",
+    "persona",
+    "árbol de usuarios",
+    "sectores",
+    "gestión de asistencia"
+   ]
+  },
+  {
+   "id": "ga-columnas-he",
+   "titulo": "Leer las columnas de horas extras",
+   "destino": [
+    10,
+    22
+   ],
+   "cubre": [
+    [
+     10,
+     22,
+     23
+    ]
+   ],
+   "claves": [
+    "hs extras",
+    "hs extras antes",
+    "hs extras después",
+    "aprobadas",
+    "turno fijo",
+    "turno flexible",
+    "entrada anticipada",
+    "salida tardía"
+   ]
+  },
+  {
+   "id": "ga-aprobar",
+   "titulo": "Aprobar horas extras",
+   "destino": [
+    10,
+    24
+   ],
+   "cubre": [
+    [
+     10,
+     24,
+     30
+    ]
+   ],
+   "claves": [
+    "aprobación",
+    "aprobadas",
+    "tildar",
+    "casillero",
+    "hs extras aprobadas",
+    "barra de herramientas"
+   ]
+  },
+  {
+   "id": "ga-resumen",
+   "titulo": "Ver el resumen y el cumplimiento por usuario",
+   "destino": [
+    10,
+    31
+   ],
+   "cubre": [
+    [
+     10,
+     31,
+     32
+    ]
+   ],
+   "claves": [
+    "resumen por usuario",
+    "cumplimiento",
+    "porcentaje",
+    "horas programadas",
+    "buk",
+    "sincronizar buk",
+    "totales",
+    "pestañas"
+   ]
+  },
+  {
+   "id": "ga-exportar",
+   "titulo": "Exportar el reporte de asistencia",
+   "destino": [
+    10,
+    33
+   ],
+   "cubre": [
+    [
+     10,
+     33,
+     33
+    ]
+   ],
+   "claves": [
+    "descargar",
+    "excel",
+    "csv",
+    "pdf",
+    "imprimir",
+    "gestión de asistencia"
+   ]
+  },
+  {
+   "id": "parte-reporte-crear",
+   "titulo": "Crear un parte desde un reporte",
+   "destino": [
+    11,
+    1
+   ],
+   "cubre": [
+    [
+     11,
+     1,
+     12
+    ]
+   ],
+   "claves": [
+    "parte de novedad",
+    "parte",
+    "novedad",
+    "justificar",
+    "justificación",
+    "ausencia sin justificar",
+    "enfermedad",
+    "naranja",
+    "motivo",
+    "observaciones",
+    "alta",
+    "nuevo",
+    "agregar",
+    "cargar",
+    "horas trabajadas",
+    "gestión de asistencia"
+   ]
+  },
+  {
+   "id": "parte-reporte-editar",
+   "titulo": "Editar un parte desde un reporte",
+   "destino": [
+    11,
+    13
+   ],
+   "cubre": [
+    [
+     11,
+     13,
+     13
+    ],
+    [
+     11,
+     17,
+     17
+    ]
+   ],
+   "claves": [
+    "modificar",
+    "cambiar",
+    "abrir parte",
+    "cancelar",
+    "favorito",
+    "parte",
+    "novedad"
+   ]
+  },
+  {
+   "id": "parte-reporte-eliminar",
+   "titulo": "Eliminar un parte desde un reporte",
+   "destino": [
+    11,
+    14
+   ],
+   "cubre": [
+    [
+     11,
+     14,
+     16
+    ]
+   ],
+   "claves": [
+    "borrar",
+    "quitar",
+    "confirmar",
+    "no se puede deshacer",
+    "parte",
+    "novedad"
+   ]
+  },
+  {
+   "id": "feriado",
+   "titulo": "Justificar un feriado",
+   "destino": [
+    11,
+    21
+   ],
+   "cubre": [
+    [
+     11,
+     21,
+     32
+    ]
+   ],
+   "claves": [
+    "feriados",
+    "parte de feriado",
+    "carga masiva",
+    "ausencia sin justificar",
+    "sector entero",
+    "todos los usuarios",
+    "motivo feriado",
+    "nuevo parte",
+    "justificación"
+   ]
+  },
+  {
+   "id": "parte-buscar",
+   "titulo": "Buscar partes ya cargados",
+   "destino": [
+    12,
+    1
+   ],
+   "cubre": [
+    [
+     12,
+     1,
+     6
+    ],
+    [
+     11,
+     18,
+     20
+    ]
+   ],
+   "claves": [
+    "partes de novedad",
+    "filtro",
+    "filtrar",
+    "ver partes",
+    "listado",
+    "rango de fechas",
+    "motivo",
+    "estado",
+    "tipo",
+    "cargo",
+    "skill",
+    "sectores",
+    "usuarios",
+    "favoritos",
+    "importar masivo",
+    "apartado"
+   ]
+  },
+  {
+   "id": "parte-crear",
+   "titulo": "Crear un parte",
+   "destino": [
+    12,
+    7
+   ],
+   "cubre": [
+    [
+     12,
+     7,
+     14
+    ]
+   ],
+   "claves": [
+    "parte de novedad",
+    "novedad",
+    "alta",
+    "nuevo",
+    "agregar",
+    "cargar",
+    "nuevo parte",
+    "formulario",
+    "motivo",
+    "falla de sistema",
+    "permiso parcial",
+    "enfermedad",
+    "jornada completa",
+    "hora desde",
+    "hora hasta",
+    "periodicidad"
+   ]
+  },
+  {
+   "id": "parte-vacaciones",
+   "titulo": "Crear un parte de varios días (vacaciones)",
+   "destino": [
+    12,
+    15
+   ],
+   "cubre": [
+    [
+     12,
+     15,
+     17
+    ]
+   ],
+   "claves": [
+    "parte de novedad",
+    "novedad",
+    "vacaciones",
+    "período",
+    "fecha desde",
+    "fecha hasta",
+    "una fila por día",
+    "alta",
+    "nuevo",
+    "agregar",
+    "cargar"
+   ]
+  },
+  {
+   "id": "parte-masivo",
+   "titulo": "Crear partes para muchas personas (carga masiva)",
+   "destino": [
+    12,
+    18
+   ],
+   "cubre": [
+    [
+     12,
+     18,
+     20
+    ]
+   ],
+   "claves": [
+    "parte de novedad",
+    "novedad",
+    "carga masiva",
+    "masivo",
+    "varios usuarios",
+    "sectores completos",
+    "un parte por persona",
+    "alta",
+    "nuevo",
+    "agregar",
+    "cargar",
+    "feriado"
+   ]
+  },
+  {
+   "id": "parte-editar",
+   "titulo": "Editar un parte",
+   "destino": [
+    12,
+    21
+   ],
+   "cubre": [
+    [
+     12,
+     21,
+     25
+    ]
+   ],
+   "claves": [
+    "parte de novedad",
+    "novedad",
+    "modificar",
+    "cambiar",
+    "clic derecho",
+    "formulario"
+   ]
+  },
+  {
+   "id": "parte-eliminar",
+   "titulo": "Eliminar un parte",
+   "destino": [
+    12,
+    26
+   ],
+   "cubre": [
+    [
+     12,
+     26,
+     28
+    ]
+   ],
+   "claves": [
+    "parte de novedad",
+    "novedad",
+    "borrar",
+    "quitar",
+    "clic derecho",
+    "confirmación"
+   ]
+  },
+  {
+   "id": "parte-exportar",
+   "titulo": "Exportar el listado de partes",
+   "destino": [
+    12,
+    29
+   ],
+   "cubre": [
+    [
+     12,
+     29,
+     30
+    ]
+   ],
+   "claves": [
+    "parte de novedad",
+    "novedad",
+    "descargar",
+    "archivo",
+    "formato"
+   ]
+  }
  ]
 }
